@@ -610,7 +610,6 @@ html, body {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   }
 }
-}
 
 body {
   margin: 0;
