@@ -46,8 +46,6 @@ export default function MenuItemCard({ item, onAdd }) {
       selected_addons: selectedAddons.map((addon) => ({ label: formatOption(addon.label), price: Number(addon.extra_price || 0) })),
       selected_size: selectedSize ? { label: formatOption(selectedSize.label), price: Number(selectedSize.price) } : null,
       price_label: item.price,
-      table_id: item.table_id || null,
-      location_id: item.location_id || null,
       previewPrice: totalPrice,
     });
     setQuantity(1);
